@@ -1,0 +1,8 @@
+target/
+allure-results/
+allure-report/
+test-output/
+.idea/
+.vscode/
+*.log
+.env
